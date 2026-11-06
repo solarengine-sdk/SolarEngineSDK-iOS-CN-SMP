@@ -7,7 +7,7 @@ let package = Package(
     name: "SolarEngineSDK-CN",
     platforms: [
         .iOS(.v11),
-        .macOS(.v11)
+        .macOS("11.5")
     ],
     products: [
         // Products define the executables and libraries a package produces, and make them visible to other packages.
@@ -23,8 +23,8 @@ let package = Package(
         // Binary target for the xcframework
         .binaryTarget(
             name: "SolarEngineSDKCNBinary",
-            url: "https://github.com/solarengine-sdk/SolarEngineSDK-iOS-CN-SMP/releases/download/1.3.1/SolarEngineSDK-CN-1.3.1.xcframework.zip",
-            checksum: "5432f75f12b12cef0266f8745083257bef6d34fd8a728edcf94b16a8b426e2a9"
+            url: "https://github.com/solarengine-sdk/SolarEngineSDK-iOS-CN-SMP/releases/download/1.3.3/SolarEngineSDK-CN-1.3.3.xcframework.zip",
+            checksum: "f5fb9fdf16b41c68cd723ec5ef4683e1eb0b785206273d8da1846bedbb6d64dc"
         ),
         
         // Wrapper target to add system frameworks and libraries
